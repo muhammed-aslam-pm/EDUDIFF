@@ -1,0 +1,2665 @@
+{
+  "metadata": {
+    "generated_on": "2026-12-17",
+    "total_students": 45,
+    "seed": 42,
+    "note": "Synthetic anonymized dataset for EDUDIFF development and testing."
+  },
+  "students": [
+    {
+      "student_code": "STU-001",
+      "age": 12,
+      "grade": 7,
+      "language_background": "Malayalam-English",
+      "archetype_hint": "Phonological Deficit",
+      "assessments": [
+        {
+          "period": 1,
+          "date": "2026-11-10",
+          "scores": {
+            "phonological_awareness": 24.5,
+            "rapid_naming_speed": 51.6,
+            "decoding_accuracy": 32.1,
+            "reading_fluency": 49.9,
+            "spelling_performance": 37.2
+          }
+        },
+        {
+          "period": 2,
+          "date": "2026-12-08",
+          "scores": {
+            "phonological_awareness": 33.3,
+            "rapid_naming_speed": 55.4,
+            "decoding_accuracy": 41.8,
+            "reading_fluency": 59.5,
+            "spelling_performance": 44.6
+          }
+        }
+      ],
+      "observation": {
+        "attention_level": 5,
+        "classroom_participation": 4,
+        "task_completion": 2,
+        "engagement": 3,
+        "flags": [
+          "sound_blending_difficulty",
+          "needs_audio_support"
+        ],
+        "note": "Observed pattern consistent with phonological deficit."
+      },
+      "activity_logs": [
+        {
+          "activity": "Phonics_Sound_Games",
+          "sessions_completed": 9,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "Multisensory_Letter_Tracing",
+          "sessions_completed": 6,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "TTS_Guided_Reading",
+          "sessions_completed": 4,
+          "teacher_feedback": "modified"
+        }
+      ]
+    },
+    {
+      "student_code": "STU-002",
+      "age": 8,
+      "grade": 3,
+      "language_background": "Malayalam-English",
+      "archetype_hint": "Fluency & Decoding Gap",
+      "assessments": [
+        {
+          "period": 1,
+          "date": "2026-11-10",
+          "scores": {
+            "phonological_awareness": 78.2,
+            "rapid_naming_speed": 56.3,
+            "decoding_accuracy": 79.6,
+            "reading_fluency": 38.5,
+            "spelling_performance": 58.0
+          }
+        },
+        {
+          "period": 2,
+          "date": "2026-12-08",
+          "scores": {
+            "phonological_awareness": 84.1,
+            "rapid_naming_speed": 59.2,
+            "decoding_accuracy": 83.4,
+            "reading_fluency": 49.1,
+            "spelling_performance": 62.1
+          }
+        }
+      ],
+      "observation": {
+        "attention_level": 4,
+        "classroom_participation": 3,
+        "task_completion": 2,
+        "engagement": 2,
+        "flags": [
+          "skips_lines",
+          "slow_reading_pace"
+        ],
+        "note": "Observed pattern consistent with fluency & decoding gap."
+      },
+      "activity_logs": [
+        {
+          "activity": "Guided_Paired_Reading",
+          "sessions_completed": 8,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "Fluency_Repeated_Reading",
+          "sessions_completed": 7,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "TTS_Pace_Modeling",
+          "sessions_completed": 3,
+          "teacher_feedback": "accepted"
+        }
+      ]
+    },
+    {
+      "student_code": "STU-003",
+      "age": 13,
+      "grade": 8,
+      "language_background": "Hindi-English",
+      "archetype_hint": "Rapid Naming & Processing",
+      "assessments": [
+        {
+          "period": 1,
+          "date": "2026-11-10",
+          "scores": {
+            "phonological_awareness": 53.6,
+            "rapid_naming_speed": 31.5,
+            "decoding_accuracy": 54.0,
+            "reading_fluency": 55.6,
+            "spelling_performance": 56.8
+          }
+        },
+        {
+          "period": 2,
+          "date": "2026-12-08",
+          "scores": {
+            "phonological_awareness": 58.2,
+            "rapid_naming_speed": 36.8,
+            "decoding_accuracy": 56.9,
+            "reading_fluency": 61.5,
+            "spelling_performance": 61.0
+          }
+        }
+      ],
+      "observation": {
+        "attention_level": 3,
+        "classroom_participation": 4,
+        "task_completion": 2,
+        "engagement": 3,
+        "flags": [
+          "word_retrieval_hesitation",
+          "visual_fatigue"
+        ],
+        "note": "Observed pattern consistent with rapid naming & processing."
+      },
+      "activity_logs": [
+        {
+          "activity": "Timed_Rapid_Naming_Drills",
+          "sessions_completed": 6,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "Flashcard_Word_Recognition",
+          "sessions_completed": 6,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "Chunked_Text_Reading",
+          "sessions_completed": 5,
+          "teacher_feedback": "rejected"
+        }
+      ]
+    },
+    {
+      "student_code": "STU-004",
+      "age": 7,
+      "grade": 2,
+      "language_background": "English",
+      "archetype_hint": "Spelling & Orthographic Focus",
+      "assessments": [
+        {
+          "period": 1,
+          "date": "2026-11-10",
+          "scores": {
+            "phonological_awareness": 58.5,
+            "rapid_naming_speed": 78.2,
+            "decoding_accuracy": 66.6,
+            "reading_fluency": 63.1,
+            "spelling_performance": 24.4
+          }
+        },
+        {
+          "period": 2,
+          "date": "2026-12-08",
+          "scores": {
+            "phonological_awareness": 60.7,
+            "rapid_naming_speed": 82.0,
+            "decoding_accuracy": 68.9,
+            "reading_fluency": 67.0,
+            "spelling_performance": 35.6
+          }
+        }
+      ],
+      "observation": {
+        "attention_level": 5,
+        "classroom_participation": 4,
+        "task_completion": 3,
+        "engagement": 3,
+        "flags": [
+          "letter_reversal",
+          "inconsistent_spelling"
+        ],
+        "note": "Observed pattern consistent with spelling & orthographic focus."
+      },
+      "activity_logs": [
+        {
+          "activity": "Structured_Spelling_Practice",
+          "sessions_completed": 11,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "TTS_Spellcheck_Assist",
+          "sessions_completed": 8,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "Word_Family_Sorting",
+          "sessions_completed": 3,
+          "teacher_feedback": "modified"
+        }
+      ]
+    },
+    {
+      "student_code": "STU-005",
+      "age": 13,
+      "grade": 8,
+      "language_background": "Malayalam-English",
+      "archetype_hint": "Phonological Deficit",
+      "assessments": [
+        {
+          "period": 1,
+          "date": "2026-11-10",
+          "scores": {
+            "phonological_awareness": 21.4,
+            "rapid_naming_speed": 57.4,
+            "decoding_accuracy": 25.3,
+            "reading_fluency": 57.3,
+            "spelling_performance": 57.6
+          }
+        },
+        {
+          "period": 2,
+          "date": "2026-12-08",
+          "scores": {
+            "phonological_awareness": 31.2,
+            "rapid_naming_speed": 61.8,
+            "decoding_accuracy": 33.6,
+            "reading_fluency": 59.6,
+            "spelling_performance": 61.8
+          }
+        }
+      ],
+      "observation": {
+        "attention_level": 2,
+        "classroom_participation": 4,
+        "task_completion": 5,
+        "engagement": 3,
+        "flags": [
+          "sound_blending_difficulty",
+          "needs_audio_support"
+        ],
+        "note": "Observed pattern consistent with phonological deficit."
+      },
+      "activity_logs": [
+        {
+          "activity": "Phonics_Sound_Games",
+          "sessions_completed": 9,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "Multisensory_Letter_Tracing",
+          "sessions_completed": 4,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "TTS_Guided_Reading",
+          "sessions_completed": 4,
+          "teacher_feedback": "modified"
+        }
+      ]
+    },
+    {
+      "student_code": "STU-006",
+      "age": 11,
+      "grade": 6,
+      "language_background": "Tamil-English",
+      "archetype_hint": "Fluency & Decoding Gap",
+      "assessments": [
+        {
+          "period": 1,
+          "date": "2026-11-10",
+          "scores": {
+            "phonological_awareness": 76.0,
+            "rapid_naming_speed": 66.1,
+            "decoding_accuracy": 77.6,
+            "reading_fluency": 28.3,
+            "spelling_performance": 64.0
+          }
+        },
+        {
+          "period": 2,
+          "date": "2026-12-08",
+          "scores": {
+            "phonological_awareness": 79.7,
+            "rapid_naming_speed": 67.1,
+            "decoding_accuracy": 80.2,
+            "reading_fluency": 32.5,
+            "spelling_performance": 69.6
+          }
+        }
+      ],
+      "observation": {
+        "attention_level": 4,
+        "classroom_participation": 3,
+        "task_completion": 2,
+        "engagement": 3,
+        "flags": [
+          "skips_lines",
+          "slow_reading_pace"
+        ],
+        "note": "Observed pattern consistent with fluency & decoding gap."
+      },
+      "activity_logs": [
+        {
+          "activity": "Guided_Paired_Reading",
+          "sessions_completed": 11,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "Fluency_Repeated_Reading",
+          "sessions_completed": 5,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "TTS_Pace_Modeling",
+          "sessions_completed": 3,
+          "teacher_feedback": "accepted"
+        }
+      ]
+    },
+    {
+      "student_code": "STU-007",
+      "age": 13,
+      "grade": 8,
+      "language_background": "English",
+      "archetype_hint": "Rapid Naming & Processing",
+      "assessments": [
+        {
+          "period": 1,
+          "date": "2026-11-10",
+          "scores": {
+            "phonological_awareness": 53.8,
+            "rapid_naming_speed": 18.6,
+            "decoding_accuracy": 54.1,
+            "reading_fluency": 51.8,
+            "spelling_performance": 54.2
+          }
+        },
+        {
+          "period": 2,
+          "date": "2026-12-08",
+          "scores": {
+            "phonological_awareness": 58.4,
+            "rapid_naming_speed": 24.2,
+            "decoding_accuracy": 56.7,
+            "reading_fluency": 57.8,
+            "spelling_performance": 58.4
+          }
+        }
+      ],
+      "observation": {
+        "attention_level": 5,
+        "classroom_participation": 5,
+        "task_completion": 2,
+        "engagement": 3,
+        "flags": [
+          "word_retrieval_hesitation",
+          "visual_fatigue"
+        ],
+        "note": "Observed pattern consistent with rapid naming & processing."
+      },
+      "activity_logs": [
+        {
+          "activity": "Timed_Rapid_Naming_Drills",
+          "sessions_completed": 7,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "Flashcard_Word_Recognition",
+          "sessions_completed": 4,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "Chunked_Text_Reading",
+          "sessions_completed": 4,
+          "teacher_feedback": "rejected"
+        }
+      ]
+    },
+    {
+      "student_code": "STU-008",
+      "age": 11,
+      "grade": 6,
+      "language_background": "Tamil-English",
+      "archetype_hint": "Spelling & Orthographic Focus",
+      "assessments": [
+        {
+          "period": 1,
+          "date": "2026-11-10",
+          "scores": {
+            "phonological_awareness": 69.7,
+            "rapid_naming_speed": 72.5,
+            "decoding_accuracy": 56.4,
+            "reading_fluency": 55.7,
+            "spelling_performance": 31.8
+          }
+        },
+        {
+          "period": 2,
+          "date": "2026-12-08",
+          "scores": {
+            "phonological_awareness": 72.1,
+            "rapid_naming_speed": 75.9,
+            "decoding_accuracy": 60.1,
+            "reading_fluency": 60.3,
+            "spelling_performance": 42.9
+          }
+        }
+      ],
+      "observation": {
+        "attention_level": 5,
+        "classroom_participation": 3,
+        "task_completion": 5,
+        "engagement": 5,
+        "flags": [
+          "letter_reversal",
+          "inconsistent_spelling"
+        ],
+        "note": "Observed pattern consistent with spelling & orthographic focus."
+      },
+      "activity_logs": [
+        {
+          "activity": "Structured_Spelling_Practice",
+          "sessions_completed": 8,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "TTS_Spellcheck_Assist",
+          "sessions_completed": 5,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "Word_Family_Sorting",
+          "sessions_completed": 3,
+          "teacher_feedback": "modified"
+        }
+      ]
+    },
+    {
+      "student_code": "STU-009",
+      "age": 9,
+      "grade": 4,
+      "language_background": "Tamil-English",
+      "archetype_hint": "Phonological Deficit",
+      "assessments": [
+        {
+          "period": 1,
+          "date": "2026-11-10",
+          "scores": {
+            "phonological_awareness": 27.8,
+            "rapid_naming_speed": 67.7,
+            "decoding_accuracy": 53.7,
+            "reading_fluency": 48.9,
+            "spelling_performance": 54.8
+          }
+        },
+        {
+          "period": 2,
+          "date": "2026-12-08",
+          "scores": {
+            "phonological_awareness": 35.4,
+            "rapid_naming_speed": 70.8,
+            "decoding_accuracy": 56.1,
+            "reading_fluency": 54.9,
+            "spelling_performance": 60.4
+          }
+        }
+      ],
+      "observation": {
+        "attention_level": 5,
+        "classroom_participation": 2,
+        "task_completion": 2,
+        "engagement": 2,
+        "flags": [
+          "sound_blending_difficulty",
+          "needs_audio_support"
+        ],
+        "note": "Observed pattern consistent with phonological deficit."
+      },
+      "activity_logs": [
+        {
+          "activity": "Phonics_Sound_Games",
+          "sessions_completed": 6,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "Multisensory_Letter_Tracing",
+          "sessions_completed": 5,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "TTS_Guided_Reading",
+          "sessions_completed": 3,
+          "teacher_feedback": "modified"
+        }
+      ]
+    },
+    {
+      "student_code": "STU-010",
+      "age": 10,
+      "grade": 5,
+      "language_background": "Hindi-English",
+      "archetype_hint": "Fluency & Decoding Gap",
+      "assessments": [
+        {
+          "period": 1,
+          "date": "2026-11-10",
+          "scores": {
+            "phonological_awareness": 69.3,
+            "rapid_naming_speed": 68.2,
+            "decoding_accuracy": 61.2,
+            "reading_fluency": 36.7,
+            "spelling_performance": 54.3
+          }
+        },
+        {
+          "period": 2,
+          "date": "2026-12-08",
+          "scores": {
+            "phonological_awareness": 73.8,
+            "rapid_naming_speed": 72.9,
+            "decoding_accuracy": 66.1,
+            "reading_fluency": 46.0,
+            "spelling_performance": 57.7
+          }
+        }
+      ],
+      "observation": {
+        "attention_level": 3,
+        "classroom_participation": 4,
+        "task_completion": 3,
+        "engagement": 2,
+        "flags": [
+          "skips_lines",
+          "slow_reading_pace"
+        ],
+        "note": "Observed pattern consistent with fluency & decoding gap."
+      },
+      "activity_logs": [
+        {
+          "activity": "Guided_Paired_Reading",
+          "sessions_completed": 11,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "Fluency_Repeated_Reading",
+          "sessions_completed": 9,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "TTS_Pace_Modeling",
+          "sessions_completed": 3,
+          "teacher_feedback": "accepted"
+        }
+      ]
+    },
+    {
+      "student_code": "STU-011",
+      "age": 7,
+      "grade": 2,
+      "language_background": "Malayalam-English",
+      "archetype_hint": "Rapid Naming & Processing",
+      "assessments": [
+        {
+          "period": 1,
+          "date": "2026-11-10",
+          "scores": {
+            "phonological_awareness": 47.6,
+            "rapid_naming_speed": 32.5,
+            "decoding_accuracy": 41.4,
+            "reading_fluency": 36.1,
+            "spelling_performance": 48.0
+          }
+        },
+        {
+          "period": 2,
+          "date": "2026-12-08",
+          "scores": {
+            "phonological_awareness": 59.1,
+            "rapid_naming_speed": 41.1,
+            "decoding_accuracy": 50.0,
+            "reading_fluency": 40.4,
+            "spelling_performance": 52.7
+          }
+        }
+      ],
+      "observation": {
+        "attention_level": 4,
+        "classroom_participation": 4,
+        "task_completion": 3,
+        "engagement": 4,
+        "flags": [
+          "word_retrieval_hesitation",
+          "visual_fatigue"
+        ],
+        "note": "Observed pattern consistent with rapid naming & processing."
+      },
+      "activity_logs": [
+        {
+          "activity": "Timed_Rapid_Naming_Drills",
+          "sessions_completed": 7,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "Flashcard_Word_Recognition",
+          "sessions_completed": 6,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "Chunked_Text_Reading",
+          "sessions_completed": 5,
+          "teacher_feedback": "rejected"
+        }
+      ]
+    },
+    {
+      "student_code": "STU-012",
+      "age": 12,
+      "grade": 7,
+      "language_background": "Hindi-English",
+      "archetype_hint": "Spelling & Orthographic Focus",
+      "assessments": [
+        {
+          "period": 1,
+          "date": "2026-11-10",
+          "scores": {
+            "phonological_awareness": 66.6,
+            "rapid_naming_speed": 70.8,
+            "decoding_accuracy": 52.7,
+            "reading_fluency": 64.6,
+            "spelling_performance": 31.4
+          }
+        },
+        {
+          "period": 2,
+          "date": "2026-12-08",
+          "scores": {
+            "phonological_awareness": 70.1,
+            "rapid_naming_speed": 72.5,
+            "decoding_accuracy": 55.4,
+            "reading_fluency": 65.9,
+            "spelling_performance": 37.4
+          }
+        }
+      ],
+      "observation": {
+        "attention_level": 4,
+        "classroom_participation": 3,
+        "task_completion": 5,
+        "engagement": 4,
+        "flags": [
+          "letter_reversal",
+          "inconsistent_spelling"
+        ],
+        "note": "Observed pattern consistent with spelling & orthographic focus."
+      },
+      "activity_logs": [
+        {
+          "activity": "Structured_Spelling_Practice",
+          "sessions_completed": 11,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "TTS_Spellcheck_Assist",
+          "sessions_completed": 9,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "Word_Family_Sorting",
+          "sessions_completed": 3,
+          "teacher_feedback": "modified"
+        }
+      ]
+    },
+    {
+      "student_code": "STU-013",
+      "age": 12,
+      "grade": 7,
+      "language_background": "Tamil-English",
+      "archetype_hint": "Phonological Deficit",
+      "assessments": [
+        {
+          "period": 1,
+          "date": "2026-11-10",
+          "scores": {
+            "phonological_awareness": 25.8,
+            "rapid_naming_speed": 70.9,
+            "decoding_accuracy": 47.5,
+            "reading_fluency": 46.3,
+            "spelling_performance": 41.0
+          }
+        },
+        {
+          "period": 2,
+          "date": "2026-12-08",
+          "scores": {
+            "phonological_awareness": 33.8,
+            "rapid_naming_speed": 73.2,
+            "decoding_accuracy": 58.8,
+            "reading_fluency": 50.7,
+            "spelling_performance": 50.1
+          }
+        }
+      ],
+      "observation": {
+        "attention_level": 4,
+        "classroom_participation": 2,
+        "task_completion": 2,
+        "engagement": 4,
+        "flags": [
+          "sound_blending_difficulty",
+          "needs_audio_support"
+        ],
+        "note": "Observed pattern consistent with phonological deficit."
+      },
+      "activity_logs": [
+        {
+          "activity": "Phonics_Sound_Games",
+          "sessions_completed": 7,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "Multisensory_Letter_Tracing",
+          "sessions_completed": 6,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "TTS_Guided_Reading",
+          "sessions_completed": 3,
+          "teacher_feedback": "modified"
+        }
+      ]
+    },
+    {
+      "student_code": "STU-014",
+      "age": 11,
+      "grade": 6,
+      "language_background": "Tamil-English",
+      "archetype_hint": "Fluency & Decoding Gap",
+      "assessments": [
+        {
+          "period": 1,
+          "date": "2026-11-10",
+          "scores": {
+            "phonological_awareness": 67.6,
+            "rapid_naming_speed": 64.9,
+            "decoding_accuracy": 79.7,
+            "reading_fluency": 30.3,
+            "spelling_performance": 62.7
+          }
+        },
+        {
+          "period": 2,
+          "date": "2026-12-08",
+          "scores": {
+            "phonological_awareness": 70.7,
+            "rapid_naming_speed": 66.1,
+            "decoding_accuracy": 82.5,
+            "reading_fluency": 41.8,
+            "spelling_performance": 68.6
+          }
+        }
+      ],
+      "observation": {
+        "attention_level": 2,
+        "classroom_participation": 4,
+        "task_completion": 3,
+        "engagement": 3,
+        "flags": [
+          "skips_lines",
+          "slow_reading_pace"
+        ],
+        "note": "Observed pattern consistent with fluency & decoding gap."
+      },
+      "activity_logs": [
+        {
+          "activity": "Guided_Paired_Reading",
+          "sessions_completed": 7,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "Fluency_Repeated_Reading",
+          "sessions_completed": 7,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "TTS_Pace_Modeling",
+          "sessions_completed": 7,
+          "teacher_feedback": "accepted"
+        }
+      ]
+    },
+    {
+      "student_code": "STU-015",
+      "age": 11,
+      "grade": 6,
+      "language_background": "Hindi-English",
+      "archetype_hint": "Rapid Naming & Processing",
+      "assessments": [
+        {
+          "period": 1,
+          "date": "2026-11-10",
+          "scores": {
+            "phonological_awareness": 70.1,
+            "rapid_naming_speed": 22.7,
+            "decoding_accuracy": 64.5,
+            "reading_fluency": 40.9,
+            "spelling_performance": 64.0
+          }
+        },
+        {
+          "period": 2,
+          "date": "2026-12-08",
+          "scores": {
+            "phonological_awareness": 74.4,
+            "rapid_naming_speed": 32.6,
+            "decoding_accuracy": 66.7,
+            "reading_fluency": 46.2,
+            "spelling_performance": 68.5
+          }
+        }
+      ],
+      "observation": {
+        "attention_level": 5,
+        "classroom_participation": 2,
+        "task_completion": 5,
+        "engagement": 3,
+        "flags": [
+          "word_retrieval_hesitation",
+          "visual_fatigue"
+        ],
+        "note": "Observed pattern consistent with rapid naming & processing."
+      },
+      "activity_logs": [
+        {
+          "activity": "Timed_Rapid_Naming_Drills",
+          "sessions_completed": 7,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "Flashcard_Word_Recognition",
+          "sessions_completed": 7,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "Chunked_Text_Reading",
+          "sessions_completed": 4,
+          "teacher_feedback": "rejected"
+        }
+      ]
+    },
+    {
+      "student_code": "STU-016",
+      "age": 13,
+      "grade": 8,
+      "language_background": "Hindi-English",
+      "archetype_hint": "Spelling & Orthographic Focus",
+      "assessments": [
+        {
+          "period": 1,
+          "date": "2026-11-10",
+          "scores": {
+            "phonological_awareness": 69.2,
+            "rapid_naming_speed": 61.9,
+            "decoding_accuracy": 61.8,
+            "reading_fluency": 73.0,
+            "spelling_performance": 33.7
+          }
+        },
+        {
+          "period": 2,
+          "date": "2026-12-08",
+          "scores": {
+            "phonological_awareness": 72.2,
+            "rapid_naming_speed": 67.8,
+            "decoding_accuracy": 65.5,
+            "reading_fluency": 78.7,
+            "spelling_performance": 38.6
+          }
+        }
+      ],
+      "observation": {
+        "attention_level": 4,
+        "classroom_participation": 3,
+        "task_completion": 4,
+        "engagement": 2,
+        "flags": [
+          "letter_reversal",
+          "inconsistent_spelling"
+        ],
+        "note": "Observed pattern consistent with spelling & orthographic focus."
+      },
+      "activity_logs": [
+        {
+          "activity": "Structured_Spelling_Practice",
+          "sessions_completed": 7,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "TTS_Spellcheck_Assist",
+          "sessions_completed": 9,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "Word_Family_Sorting",
+          "sessions_completed": 6,
+          "teacher_feedback": "modified"
+        }
+      ]
+    },
+    {
+      "student_code": "STU-017",
+      "age": 12,
+      "grade": 7,
+      "language_background": "Hindi-English",
+      "archetype_hint": "Phonological Deficit",
+      "assessments": [
+        {
+          "period": 1,
+          "date": "2026-11-10",
+          "scores": {
+            "phonological_awareness": 33.5,
+            "rapid_naming_speed": 55.7,
+            "decoding_accuracy": 50.1,
+            "reading_fluency": 50.3,
+            "spelling_performance": 48.3
+          }
+        },
+        {
+          "period": 2,
+          "date": "2026-12-08",
+          "scores": {
+            "phonological_awareness": 45.0,
+            "rapid_naming_speed": 60.4,
+            "decoding_accuracy": 52.1,
+            "reading_fluency": 53.5,
+            "spelling_performance": 59.9
+          }
+        }
+      ],
+      "observation": {
+        "attention_level": 4,
+        "classroom_participation": 4,
+        "task_completion": 2,
+        "engagement": 4,
+        "flags": [
+          "sound_blending_difficulty",
+          "needs_audio_support"
+        ],
+        "note": "Observed pattern consistent with phonological deficit."
+      },
+      "activity_logs": [
+        {
+          "activity": "Phonics_Sound_Games",
+          "sessions_completed": 10,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "Multisensory_Letter_Tracing",
+          "sessions_completed": 6,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "TTS_Guided_Reading",
+          "sessions_completed": 5,
+          "teacher_feedback": "modified"
+        }
+      ]
+    },
+    {
+      "student_code": "STU-018",
+      "age": 10,
+      "grade": 5,
+      "language_background": "Malayalam-English",
+      "archetype_hint": "Fluency & Decoding Gap",
+      "assessments": [
+        {
+          "period": 1,
+          "date": "2026-11-10",
+          "scores": {
+            "phonological_awareness": 68.4,
+            "rapid_naming_speed": 61.5,
+            "decoding_accuracy": 73.0,
+            "reading_fluency": 41.5,
+            "spelling_performance": 61.8
+          }
+        },
+        {
+          "period": 2,
+          "date": "2026-12-08",
+          "scores": {
+            "phonological_awareness": 73.6,
+            "rapid_naming_speed": 64.0,
+            "decoding_accuracy": 75.1,
+            "reading_fluency": 51.8,
+            "spelling_performance": 65.8
+          }
+        }
+      ],
+      "observation": {
+        "attention_level": 4,
+        "classroom_participation": 5,
+        "task_completion": 5,
+        "engagement": 5,
+        "flags": [
+          "skips_lines",
+          "slow_reading_pace"
+        ],
+        "note": "Observed pattern consistent with fluency & decoding gap."
+      },
+      "activity_logs": [
+        {
+          "activity": "Guided_Paired_Reading",
+          "sessions_completed": 8,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "Fluency_Repeated_Reading",
+          "sessions_completed": 9,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "TTS_Pace_Modeling",
+          "sessions_completed": 6,
+          "teacher_feedback": "accepted"
+        }
+      ]
+    },
+    {
+      "student_code": "STU-019",
+      "age": 12,
+      "grade": 7,
+      "language_background": "English",
+      "archetype_hint": "Rapid Naming & Processing",
+      "assessments": [
+        {
+          "period": 1,
+          "date": "2026-11-10",
+          "scores": {
+            "phonological_awareness": 50.3,
+            "rapid_naming_speed": 27.0,
+            "decoding_accuracy": 63.9,
+            "reading_fluency": 35.8,
+            "spelling_performance": 50.8
+          }
+        },
+        {
+          "period": 2,
+          "date": "2026-12-08",
+          "scores": {
+            "phonological_awareness": 53.7,
+            "rapid_naming_speed": 37.8,
+            "decoding_accuracy": 65.3,
+            "reading_fluency": 43.1,
+            "spelling_performance": 54.9
+          }
+        }
+      ],
+      "observation": {
+        "attention_level": 3,
+        "classroom_participation": 5,
+        "task_completion": 5,
+        "engagement": 5,
+        "flags": [
+          "word_retrieval_hesitation",
+          "visual_fatigue"
+        ],
+        "note": "Observed pattern consistent with rapid naming & processing."
+      },
+      "activity_logs": [
+        {
+          "activity": "Timed_Rapid_Naming_Drills",
+          "sessions_completed": 7,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "Flashcard_Word_Recognition",
+          "sessions_completed": 5,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "Chunked_Text_Reading",
+          "sessions_completed": 2,
+          "teacher_feedback": "rejected"
+        }
+      ]
+    },
+    {
+      "student_code": "STU-020",
+      "age": 13,
+      "grade": 8,
+      "language_background": "Hindi-English",
+      "archetype_hint": "Spelling & Orthographic Focus",
+      "assessments": [
+        {
+          "period": 1,
+          "date": "2026-11-10",
+          "scores": {
+            "phonological_awareness": 64.2,
+            "rapid_naming_speed": 62.0,
+            "decoding_accuracy": 55.2,
+            "reading_fluency": 59.1,
+            "spelling_performance": 35.4
+          }
+        },
+        {
+          "period": 2,
+          "date": "2026-12-08",
+          "scores": {
+            "phonological_awareness": 68.5,
+            "rapid_naming_speed": 67.9,
+            "decoding_accuracy": 59.2,
+            "reading_fluency": 64.9,
+            "spelling_performance": 46.5
+          }
+        }
+      ],
+      "observation": {
+        "attention_level": 5,
+        "classroom_participation": 5,
+        "task_completion": 3,
+        "engagement": 5,
+        "flags": [
+          "letter_reversal",
+          "inconsistent_spelling"
+        ],
+        "note": "Observed pattern consistent with spelling & orthographic focus."
+      },
+      "activity_logs": [
+        {
+          "activity": "Structured_Spelling_Practice",
+          "sessions_completed": 10,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "TTS_Spellcheck_Assist",
+          "sessions_completed": 7,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "Word_Family_Sorting",
+          "sessions_completed": 4,
+          "teacher_feedback": "modified"
+        }
+      ]
+    },
+    {
+      "student_code": "STU-021",
+      "age": 13,
+      "grade": 8,
+      "language_background": "Tamil-English",
+      "archetype_hint": "Phonological Deficit",
+      "assessments": [
+        {
+          "period": 1,
+          "date": "2026-11-10",
+          "scores": {
+            "phonological_awareness": 38.0,
+            "rapid_naming_speed": 61.2,
+            "decoding_accuracy": 45.9,
+            "reading_fluency": 61.9,
+            "spelling_performance": 38.3
+          }
+        },
+        {
+          "period": 2,
+          "date": "2026-12-08",
+          "scores": {
+            "phonological_awareness": 43.2,
+            "rapid_naming_speed": 63.3,
+            "decoding_accuracy": 53.2,
+            "reading_fluency": 64.6,
+            "spelling_performance": 46.0
+          }
+        }
+      ],
+      "observation": {
+        "attention_level": 2,
+        "classroom_participation": 3,
+        "task_completion": 5,
+        "engagement": 5,
+        "flags": [
+          "sound_blending_difficulty",
+          "needs_audio_support"
+        ],
+        "note": "Observed pattern consistent with phonological deficit."
+      },
+      "activity_logs": [
+        {
+          "activity": "Phonics_Sound_Games",
+          "sessions_completed": 10,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "Multisensory_Letter_Tracing",
+          "sessions_completed": 4,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "TTS_Guided_Reading",
+          "sessions_completed": 6,
+          "teacher_feedback": "modified"
+        }
+      ]
+    },
+    {
+      "student_code": "STU-022",
+      "age": 10,
+      "grade": 5,
+      "language_background": "Tamil-English",
+      "archetype_hint": "Fluency & Decoding Gap",
+      "assessments": [
+        {
+          "period": 1,
+          "date": "2026-11-10",
+          "scores": {
+            "phonological_awareness": 60.1,
+            "rapid_naming_speed": 55.8,
+            "decoding_accuracy": 76.2,
+            "reading_fluency": 33.3,
+            "spelling_performance": 60.1
+          }
+        },
+        {
+          "period": 2,
+          "date": "2026-12-08",
+          "scores": {
+            "phonological_awareness": 62.2,
+            "rapid_naming_speed": 57.9,
+            "decoding_accuracy": 79.4,
+            "reading_fluency": 37.5,
+            "spelling_performance": 62.8
+          }
+        }
+      ],
+      "observation": {
+        "attention_level": 5,
+        "classroom_participation": 3,
+        "task_completion": 5,
+        "engagement": 3,
+        "flags": [
+          "skips_lines",
+          "slow_reading_pace"
+        ],
+        "note": "Observed pattern consistent with fluency & decoding gap."
+      },
+      "activity_logs": [
+        {
+          "activity": "Guided_Paired_Reading",
+          "sessions_completed": 11,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "Fluency_Repeated_Reading",
+          "sessions_completed": 9,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "TTS_Pace_Modeling",
+          "sessions_completed": 3,
+          "teacher_feedback": "accepted"
+        }
+      ]
+    },
+    {
+      "student_code": "STU-023",
+      "age": 11,
+      "grade": 6,
+      "language_background": "Malayalam-English",
+      "archetype_hint": "Rapid Naming & Processing",
+      "assessments": [
+        {
+          "period": 1,
+          "date": "2026-11-10",
+          "scores": {
+            "phonological_awareness": 68.0,
+            "rapid_naming_speed": 23.6,
+            "decoding_accuracy": 57.9,
+            "reading_fluency": 40.0,
+            "spelling_performance": 51.7
+          }
+        },
+        {
+          "period": 2,
+          "date": "2026-12-08",
+          "scores": {
+            "phonological_awareness": 72.8,
+            "rapid_naming_speed": 34.3,
+            "decoding_accuracy": 60.2,
+            "reading_fluency": 44.7,
+            "spelling_performance": 52.8
+          }
+        }
+      ],
+      "observation": {
+        "attention_level": 2,
+        "classroom_participation": 4,
+        "task_completion": 3,
+        "engagement": 2,
+        "flags": [
+          "word_retrieval_hesitation",
+          "visual_fatigue"
+        ],
+        "note": "Observed pattern consistent with rapid naming & processing."
+      },
+      "activity_logs": [
+        {
+          "activity": "Timed_Rapid_Naming_Drills",
+          "sessions_completed": 6,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "Flashcard_Word_Recognition",
+          "sessions_completed": 4,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "Chunked_Text_Reading",
+          "sessions_completed": 3,
+          "teacher_feedback": "rejected"
+        }
+      ]
+    },
+    {
+      "student_code": "STU-024",
+      "age": 13,
+      "grade": 8,
+      "language_background": "Malayalam-English",
+      "archetype_hint": "Spelling & Orthographic Focus",
+      "assessments": [
+        {
+          "period": 1,
+          "date": "2026-11-10",
+          "scores": {
+            "phonological_awareness": 53.0,
+            "rapid_naming_speed": 61.1,
+            "decoding_accuracy": 68.9,
+            "reading_fluency": 55.5,
+            "spelling_performance": 19.6
+          }
+        },
+        {
+          "period": 2,
+          "date": "2026-12-08",
+          "scores": {
+            "phonological_awareness": 57.0,
+            "rapid_naming_speed": 65.8,
+            "decoding_accuracy": 70.5,
+            "reading_fluency": 60.6,
+            "spelling_performance": 31.3
+          }
+        }
+      ],
+      "observation": {
+        "attention_level": 2,
+        "classroom_participation": 2,
+        "task_completion": 4,
+        "engagement": 5,
+        "flags": [
+          "letter_reversal",
+          "inconsistent_spelling"
+        ],
+        "note": "Observed pattern consistent with spelling & orthographic focus."
+      },
+      "activity_logs": [
+        {
+          "activity": "Structured_Spelling_Practice",
+          "sessions_completed": 10,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "TTS_Spellcheck_Assist",
+          "sessions_completed": 6,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "Word_Family_Sorting",
+          "sessions_completed": 3,
+          "teacher_feedback": "modified"
+        }
+      ]
+    },
+    {
+      "student_code": "STU-025",
+      "age": 7,
+      "grade": 2,
+      "language_background": "Tamil-English",
+      "archetype_hint": "Phonological Deficit",
+      "assessments": [
+        {
+          "period": 1,
+          "date": "2026-11-10",
+          "scores": {
+            "phonological_awareness": 36.8,
+            "rapid_naming_speed": 73.7,
+            "decoding_accuracy": 46.9,
+            "reading_fluency": 51.4,
+            "spelling_performance": 53.5
+          }
+        },
+        {
+          "period": 2,
+          "date": "2026-12-08",
+          "scores": {
+            "phonological_awareness": 40.9,
+            "rapid_naming_speed": 76.8,
+            "decoding_accuracy": 54.8,
+            "reading_fluency": 54.6,
+            "spelling_performance": 56.3
+          }
+        }
+      ],
+      "observation": {
+        "attention_level": 5,
+        "classroom_participation": 3,
+        "task_completion": 5,
+        "engagement": 3,
+        "flags": [
+          "sound_blending_difficulty",
+          "needs_audio_support"
+        ],
+        "note": "Observed pattern consistent with phonological deficit."
+      },
+      "activity_logs": [
+        {
+          "activity": "Phonics_Sound_Games",
+          "sessions_completed": 10,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "Multisensory_Letter_Tracing",
+          "sessions_completed": 6,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "TTS_Guided_Reading",
+          "sessions_completed": 6,
+          "teacher_feedback": "modified"
+        }
+      ]
+    },
+    {
+      "student_code": "STU-026",
+      "age": 10,
+      "grade": 5,
+      "language_background": "English",
+      "archetype_hint": "Fluency & Decoding Gap",
+      "assessments": [
+        {
+          "period": 1,
+          "date": "2026-11-10",
+          "scores": {
+            "phonological_awareness": 68.2,
+            "rapid_naming_speed": 63.5,
+            "decoding_accuracy": 83.5,
+            "reading_fluency": 28.1,
+            "spelling_performance": 59.0
+          }
+        },
+        {
+          "period": 2,
+          "date": "2026-12-08",
+          "scores": {
+            "phonological_awareness": 72.3,
+            "rapid_naming_speed": 66.4,
+            "decoding_accuracy": 84.6,
+            "reading_fluency": 38.9,
+            "spelling_performance": 60.9
+          }
+        }
+      ],
+      "observation": {
+        "attention_level": 3,
+        "classroom_participation": 4,
+        "task_completion": 4,
+        "engagement": 4,
+        "flags": [
+          "skips_lines",
+          "slow_reading_pace"
+        ],
+        "note": "Observed pattern consistent with fluency & decoding gap."
+      },
+      "activity_logs": [
+        {
+          "activity": "Guided_Paired_Reading",
+          "sessions_completed": 9,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "Fluency_Repeated_Reading",
+          "sessions_completed": 9,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "TTS_Pace_Modeling",
+          "sessions_completed": 5,
+          "teacher_feedback": "accepted"
+        }
+      ]
+    },
+    {
+      "student_code": "STU-027",
+      "age": 11,
+      "grade": 6,
+      "language_background": "Malayalam-English",
+      "archetype_hint": "Rapid Naming & Processing",
+      "assessments": [
+        {
+          "period": 1,
+          "date": "2026-11-10",
+          "scores": {
+            "phonological_awareness": 76.3,
+            "rapid_naming_speed": 32.8,
+            "decoding_accuracy": 61.1,
+            "reading_fluency": 41.5,
+            "spelling_performance": 62.3
+          }
+        },
+        {
+          "period": 2,
+          "date": "2026-12-08",
+          "scores": {
+            "phonological_awareness": 80.8,
+            "rapid_naming_speed": 39.2,
+            "decoding_accuracy": 65.0,
+            "reading_fluency": 49.3,
+            "spelling_performance": 66.0
+          }
+        }
+      ],
+      "observation": {
+        "attention_level": 5,
+        "classroom_participation": 4,
+        "task_completion": 4,
+        "engagement": 5,
+        "flags": [
+          "word_retrieval_hesitation",
+          "visual_fatigue"
+        ],
+        "note": "Observed pattern consistent with rapid naming & processing."
+      },
+      "activity_logs": [
+        {
+          "activity": "Timed_Rapid_Naming_Drills",
+          "sessions_completed": 8,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "Flashcard_Word_Recognition",
+          "sessions_completed": 6,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "Chunked_Text_Reading",
+          "sessions_completed": 4,
+          "teacher_feedback": "rejected"
+        }
+      ]
+    },
+    {
+      "student_code": "STU-028",
+      "age": 7,
+      "grade": 2,
+      "language_background": "English",
+      "archetype_hint": "Spelling & Orthographic Focus",
+      "assessments": [
+        {
+          "period": 1,
+          "date": "2026-11-10",
+          "scores": {
+            "phonological_awareness": 71.1,
+            "rapid_naming_speed": 62.0,
+            "decoding_accuracy": 62.7,
+            "reading_fluency": 56.1,
+            "spelling_performance": 31.0
+          }
+        },
+        {
+          "period": 2,
+          "date": "2026-12-08",
+          "scores": {
+            "phonological_awareness": 75.9,
+            "rapid_naming_speed": 66.0,
+            "decoding_accuracy": 68.6,
+            "reading_fluency": 61.3,
+            "spelling_performance": 37.4
+          }
+        }
+      ],
+      "observation": {
+        "attention_level": 4,
+        "classroom_participation": 3,
+        "task_completion": 4,
+        "engagement": 2,
+        "flags": [
+          "letter_reversal",
+          "inconsistent_spelling"
+        ],
+        "note": "Observed pattern consistent with spelling & orthographic focus."
+      },
+      "activity_logs": [
+        {
+          "activity": "Structured_Spelling_Practice",
+          "sessions_completed": 11,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "TTS_Spellcheck_Assist",
+          "sessions_completed": 6,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "Word_Family_Sorting",
+          "sessions_completed": 5,
+          "teacher_feedback": "modified"
+        }
+      ]
+    },
+    {
+      "student_code": "STU-029",
+      "age": 7,
+      "grade": 2,
+      "language_background": "Tamil-English",
+      "archetype_hint": "Phonological Deficit",
+      "assessments": [
+        {
+          "period": 1,
+          "date": "2026-11-10",
+          "scores": {
+            "phonological_awareness": 34.3,
+            "rapid_naming_speed": 70.5,
+            "decoding_accuracy": 43.1,
+            "reading_fluency": 48.0,
+            "spelling_performance": 45.5
+          }
+        },
+        {
+          "period": 2,
+          "date": "2026-12-08",
+          "scores": {
+            "phonological_awareness": 45.8,
+            "rapid_naming_speed": 73.9,
+            "decoding_accuracy": 53.7,
+            "reading_fluency": 55.2,
+            "spelling_performance": 50.1
+          }
+        }
+      ],
+      "observation": {
+        "attention_level": 2,
+        "classroom_participation": 3,
+        "task_completion": 3,
+        "engagement": 4,
+        "flags": [
+          "sound_blending_difficulty",
+          "needs_audio_support"
+        ],
+        "note": "Observed pattern consistent with phonological deficit."
+      },
+      "activity_logs": [
+        {
+          "activity": "Phonics_Sound_Games",
+          "sessions_completed": 6,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "Multisensory_Letter_Tracing",
+          "sessions_completed": 5,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "TTS_Guided_Reading",
+          "sessions_completed": 2,
+          "teacher_feedback": "modified"
+        }
+      ]
+    },
+    {
+      "student_code": "STU-030",
+      "age": 11,
+      "grade": 6,
+      "language_background": "Malayalam-English",
+      "archetype_hint": "Fluency & Decoding Gap",
+      "assessments": [
+        {
+          "period": 1,
+          "date": "2026-11-10",
+          "scores": {
+            "phonological_awareness": 70.7,
+            "rapid_naming_speed": 62.0,
+            "decoding_accuracy": 77.8,
+            "reading_fluency": 28.7,
+            "spelling_performance": 61.1
+          }
+        },
+        {
+          "period": 2,
+          "date": "2026-12-08",
+          "scores": {
+            "phonological_awareness": 72.0,
+            "rapid_naming_speed": 67.8,
+            "decoding_accuracy": 79.3,
+            "reading_fluency": 38.8,
+            "spelling_performance": 65.2
+          }
+        }
+      ],
+      "observation": {
+        "attention_level": 4,
+        "classroom_participation": 2,
+        "task_completion": 3,
+        "engagement": 3,
+        "flags": [
+          "skips_lines",
+          "slow_reading_pace"
+        ],
+        "note": "Observed pattern consistent with fluency & decoding gap."
+      },
+      "activity_logs": [
+        {
+          "activity": "Guided_Paired_Reading",
+          "sessions_completed": 8,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "Fluency_Repeated_Reading",
+          "sessions_completed": 9,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "TTS_Pace_Modeling",
+          "sessions_completed": 3,
+          "teacher_feedback": "accepted"
+        }
+      ]
+    },
+    {
+      "student_code": "STU-031",
+      "age": 7,
+      "grade": 2,
+      "language_background": "Hindi-English",
+      "archetype_hint": "Rapid Naming & Processing",
+      "assessments": [
+        {
+          "period": 1,
+          "date": "2026-11-10",
+          "scores": {
+            "phonological_awareness": 59.9,
+            "rapid_naming_speed": 18.1,
+            "decoding_accuracy": 50.6,
+            "reading_fluency": 41.3,
+            "spelling_performance": 49.3
+          }
+        },
+        {
+          "period": 2,
+          "date": "2026-12-08",
+          "scores": {
+            "phonological_awareness": 63.8,
+            "rapid_naming_speed": 28.5,
+            "decoding_accuracy": 52.6,
+            "reading_fluency": 46.2,
+            "spelling_performance": 55.1
+          }
+        }
+      ],
+      "observation": {
+        "attention_level": 3,
+        "classroom_participation": 4,
+        "task_completion": 3,
+        "engagement": 2,
+        "flags": [
+          "word_retrieval_hesitation",
+          "visual_fatigue"
+        ],
+        "note": "Observed pattern consistent with rapid naming & processing."
+      },
+      "activity_logs": [
+        {
+          "activity": "Timed_Rapid_Naming_Drills",
+          "sessions_completed": 6,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "Flashcard_Word_Recognition",
+          "sessions_completed": 5,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "Chunked_Text_Reading",
+          "sessions_completed": 4,
+          "teacher_feedback": "rejected"
+        }
+      ]
+    },
+    {
+      "student_code": "STU-032",
+      "age": 10,
+      "grade": 5,
+      "language_background": "Hindi-English",
+      "archetype_hint": "Spelling & Orthographic Focus",
+      "assessments": [
+        {
+          "period": 1,
+          "date": "2026-11-10",
+          "scores": {
+            "phonological_awareness": 62.0,
+            "rapid_naming_speed": 69.0,
+            "decoding_accuracy": 59.3,
+            "reading_fluency": 63.5,
+            "spelling_performance": 29.8
+          }
+        },
+        {
+          "period": 2,
+          "date": "2026-12-08",
+          "scores": {
+            "phonological_awareness": 64.6,
+            "rapid_naming_speed": 71.3,
+            "decoding_accuracy": 60.8,
+            "reading_fluency": 69.3,
+            "spelling_performance": 40.5
+          }
+        }
+      ],
+      "observation": {
+        "attention_level": 2,
+        "classroom_participation": 4,
+        "task_completion": 2,
+        "engagement": 3,
+        "flags": [
+          "letter_reversal",
+          "inconsistent_spelling"
+        ],
+        "note": "Observed pattern consistent with spelling & orthographic focus."
+      },
+      "activity_logs": [
+        {
+          "activity": "Structured_Spelling_Practice",
+          "sessions_completed": 10,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "TTS_Spellcheck_Assist",
+          "sessions_completed": 9,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "Word_Family_Sorting",
+          "sessions_completed": 6,
+          "teacher_feedback": "modified"
+        }
+      ]
+    },
+    {
+      "student_code": "STU-033",
+      "age": 8,
+      "grade": 3,
+      "language_background": "Tamil-English",
+      "archetype_hint": "Phonological Deficit",
+      "assessments": [
+        {
+          "period": 1,
+          "date": "2026-11-10",
+          "scores": {
+            "phonological_awareness": 40.7,
+            "rapid_naming_speed": 76.0,
+            "decoding_accuracy": 38.5,
+            "reading_fluency": 43.5,
+            "spelling_performance": 36.2
+          }
+        },
+        {
+          "period": 2,
+          "date": "2026-12-08",
+          "scores": {
+            "phonological_awareness": 50.0,
+            "rapid_naming_speed": 79.0,
+            "decoding_accuracy": 48.6,
+            "reading_fluency": 47.8,
+            "spelling_performance": 40.9
+          }
+        }
+      ],
+      "observation": {
+        "attention_level": 4,
+        "classroom_participation": 4,
+        "task_completion": 2,
+        "engagement": 5,
+        "flags": [
+          "sound_blending_difficulty",
+          "needs_audio_support"
+        ],
+        "note": "Observed pattern consistent with phonological deficit."
+      },
+      "activity_logs": [
+        {
+          "activity": "Phonics_Sound_Games",
+          "sessions_completed": 10,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "Multisensory_Letter_Tracing",
+          "sessions_completed": 4,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "TTS_Guided_Reading",
+          "sessions_completed": 6,
+          "teacher_feedback": "modified"
+        }
+      ]
+    },
+    {
+      "student_code": "STU-034",
+      "age": 10,
+      "grade": 5,
+      "language_background": "Tamil-English",
+      "archetype_hint": "Fluency & Decoding Gap",
+      "assessments": [
+        {
+          "period": 1,
+          "date": "2026-11-10",
+          "scores": {
+            "phonological_awareness": 60.6,
+            "rapid_naming_speed": 57.3,
+            "decoding_accuracy": 68.8,
+            "reading_fluency": 25.9,
+            "spelling_performance": 57.7
+          }
+        },
+        {
+          "period": 2,
+          "date": "2026-12-08",
+          "scores": {
+            "phonological_awareness": 66.0,
+            "rapid_naming_speed": 60.7,
+            "decoding_accuracy": 69.9,
+            "reading_fluency": 34.9,
+            "spelling_performance": 62.7
+          }
+        }
+      ],
+      "observation": {
+        "attention_level": 3,
+        "classroom_participation": 4,
+        "task_completion": 2,
+        "engagement": 5,
+        "flags": [
+          "skips_lines",
+          "slow_reading_pace"
+        ],
+        "note": "Observed pattern consistent with fluency & decoding gap."
+      },
+      "activity_logs": [
+        {
+          "activity": "Guided_Paired_Reading",
+          "sessions_completed": 7,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "Fluency_Repeated_Reading",
+          "sessions_completed": 6,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "TTS_Pace_Modeling",
+          "sessions_completed": 3,
+          "teacher_feedback": "accepted"
+        }
+      ]
+    },
+    {
+      "student_code": "STU-035",
+      "age": 7,
+      "grade": 2,
+      "language_background": "Tamil-English",
+      "archetype_hint": "Rapid Naming & Processing",
+      "assessments": [
+        {
+          "period": 1,
+          "date": "2026-11-10",
+          "scores": {
+            "phonological_awareness": 69.5,
+            "rapid_naming_speed": 31.2,
+            "decoding_accuracy": 58.8,
+            "reading_fluency": 45.9,
+            "spelling_performance": 55.1
+          }
+        },
+        {
+          "period": 2,
+          "date": "2026-12-08",
+          "scores": {
+            "phonological_awareness": 73.5,
+            "rapid_naming_speed": 41.2,
+            "decoding_accuracy": 60.5,
+            "reading_fluency": 50.5,
+            "spelling_performance": 60.0
+          }
+        }
+      ],
+      "observation": {
+        "attention_level": 5,
+        "classroom_participation": 4,
+        "task_completion": 4,
+        "engagement": 2,
+        "flags": [
+          "word_retrieval_hesitation",
+          "visual_fatigue"
+        ],
+        "note": "Observed pattern consistent with rapid naming & processing."
+      },
+      "activity_logs": [
+        {
+          "activity": "Timed_Rapid_Naming_Drills",
+          "sessions_completed": 8,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "Flashcard_Word_Recognition",
+          "sessions_completed": 6,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "Chunked_Text_Reading",
+          "sessions_completed": 6,
+          "teacher_feedback": "rejected"
+        }
+      ]
+    },
+    {
+      "student_code": "STU-036",
+      "age": 13,
+      "grade": 8,
+      "language_background": "Hindi-English",
+      "archetype_hint": "Spelling & Orthographic Focus",
+      "assessments": [
+        {
+          "period": 1,
+          "date": "2026-11-10",
+          "scores": {
+            "phonological_awareness": 59.4,
+            "rapid_naming_speed": 65.6,
+            "decoding_accuracy": 68.5,
+            "reading_fluency": 61.3,
+            "spelling_performance": 36.8
+          }
+        },
+        {
+          "period": 2,
+          "date": "2026-12-08",
+          "scores": {
+            "phonological_awareness": 63.3,
+            "rapid_naming_speed": 67.8,
+            "decoding_accuracy": 73.4,
+            "reading_fluency": 62.5,
+            "spelling_performance": 46.8
+          }
+        }
+      ],
+      "observation": {
+        "attention_level": 5,
+        "classroom_participation": 5,
+        "task_completion": 3,
+        "engagement": 5,
+        "flags": [
+          "letter_reversal",
+          "inconsistent_spelling"
+        ],
+        "note": "Observed pattern consistent with spelling & orthographic focus."
+      },
+      "activity_logs": [
+        {
+          "activity": "Structured_Spelling_Practice",
+          "sessions_completed": 7,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "TTS_Spellcheck_Assist",
+          "sessions_completed": 6,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "Word_Family_Sorting",
+          "sessions_completed": 7,
+          "teacher_feedback": "modified"
+        }
+      ]
+    },
+    {
+      "student_code": "STU-037",
+      "age": 13,
+      "grade": 8,
+      "language_background": "Hindi-English",
+      "archetype_hint": "Phonological Deficit",
+      "assessments": [
+        {
+          "period": 1,
+          "date": "2026-11-10",
+          "scores": {
+            "phonological_awareness": 25.0,
+            "rapid_naming_speed": 71.8,
+            "decoding_accuracy": 33.5,
+            "reading_fluency": 65.3,
+            "spelling_performance": 37.1
+          }
+        },
+        {
+          "period": 2,
+          "date": "2026-12-08",
+          "scores": {
+            "phonological_awareness": 34.0,
+            "rapid_naming_speed": 74.8,
+            "decoding_accuracy": 38.1,
+            "reading_fluency": 67.9,
+            "spelling_performance": 46.5
+          }
+        }
+      ],
+      "observation": {
+        "attention_level": 5,
+        "classroom_participation": 4,
+        "task_completion": 5,
+        "engagement": 2,
+        "flags": [
+          "sound_blending_difficulty",
+          "needs_audio_support"
+        ],
+        "note": "Observed pattern consistent with phonological deficit."
+      },
+      "activity_logs": [
+        {
+          "activity": "Phonics_Sound_Games",
+          "sessions_completed": 10,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "Multisensory_Letter_Tracing",
+          "sessions_completed": 4,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "TTS_Guided_Reading",
+          "sessions_completed": 3,
+          "teacher_feedback": "modified"
+        }
+      ]
+    },
+    {
+      "student_code": "STU-038",
+      "age": 8,
+      "grade": 3,
+      "language_background": "Malayalam-English",
+      "archetype_hint": "Fluency & Decoding Gap",
+      "assessments": [
+        {
+          "period": 1,
+          "date": "2026-11-10",
+          "scores": {
+            "phonological_awareness": 71.0,
+            "rapid_naming_speed": 60.4,
+            "decoding_accuracy": 81.5,
+            "reading_fluency": 32.0,
+            "spelling_performance": 45.9
+          }
+        },
+        {
+          "period": 2,
+          "date": "2026-12-08",
+          "scores": {
+            "phonological_awareness": 76.0,
+            "rapid_naming_speed": 62.9,
+            "decoding_accuracy": 84.4,
+            "reading_fluency": 37.2,
+            "spelling_performance": 54.1
+          }
+        }
+      ],
+      "observation": {
+        "attention_level": 3,
+        "classroom_participation": 3,
+        "task_completion": 3,
+        "engagement": 2,
+        "flags": [
+          "skips_lines",
+          "slow_reading_pace"
+        ],
+        "note": "Observed pattern consistent with fluency & decoding gap."
+      },
+      "activity_logs": [
+        {
+          "activity": "Guided_Paired_Reading",
+          "sessions_completed": 11,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "Fluency_Repeated_Reading",
+          "sessions_completed": 8,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "TTS_Pace_Modeling",
+          "sessions_completed": 7,
+          "teacher_feedback": "accepted"
+        }
+      ]
+    },
+    {
+      "student_code": "STU-039",
+      "age": 10,
+      "grade": 5,
+      "language_background": "Hindi-English",
+      "archetype_hint": "Rapid Naming & Processing",
+      "assessments": [
+        {
+          "period": 1,
+          "date": "2026-11-10",
+          "scores": {
+            "phonological_awareness": 73.8,
+            "rapid_naming_speed": 27.8,
+            "decoding_accuracy": 55.4,
+            "reading_fluency": 53.3,
+            "spelling_performance": 60.0
+          }
+        },
+        {
+          "period": 2,
+          "date": "2026-12-08",
+          "scores": {
+            "phonological_awareness": 76.5,
+            "rapid_naming_speed": 36.5,
+            "decoding_accuracy": 59.6,
+            "reading_fluency": 56.4,
+            "spelling_performance": 62.3
+          }
+        }
+      ],
+      "observation": {
+        "attention_level": 4,
+        "classroom_participation": 3,
+        "task_completion": 5,
+        "engagement": 5,
+        "flags": [
+          "word_retrieval_hesitation",
+          "visual_fatigue"
+        ],
+        "note": "Observed pattern consistent with rapid naming & processing."
+      },
+      "activity_logs": [
+        {
+          "activity": "Timed_Rapid_Naming_Drills",
+          "sessions_completed": 6,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "Flashcard_Word_Recognition",
+          "sessions_completed": 5,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "Chunked_Text_Reading",
+          "sessions_completed": 5,
+          "teacher_feedback": "rejected"
+        }
+      ]
+    },
+    {
+      "student_code": "STU-040",
+      "age": 11,
+      "grade": 6,
+      "language_background": "English",
+      "archetype_hint": "Spelling & Orthographic Focus",
+      "assessments": [
+        {
+          "period": 1,
+          "date": "2026-11-10",
+          "scores": {
+            "phonological_awareness": 63.5,
+            "rapid_naming_speed": 75.7,
+            "decoding_accuracy": 63.6,
+            "reading_fluency": 55.0,
+            "spelling_performance": 38.2
+          }
+        },
+        {
+          "period": 2,
+          "date": "2026-12-08",
+          "scores": {
+            "phonological_awareness": 69.1,
+            "rapid_naming_speed": 80.4,
+            "decoding_accuracy": 68.8,
+            "reading_fluency": 60.5,
+            "spelling_performance": 48.4
+          }
+        }
+      ],
+      "observation": {
+        "attention_level": 3,
+        "classroom_participation": 4,
+        "task_completion": 3,
+        "engagement": 3,
+        "flags": [
+          "letter_reversal",
+          "inconsistent_spelling"
+        ],
+        "note": "Observed pattern consistent with spelling & orthographic focus."
+      },
+      "activity_logs": [
+        {
+          "activity": "Structured_Spelling_Practice",
+          "sessions_completed": 11,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "TTS_Spellcheck_Assist",
+          "sessions_completed": 7,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "Word_Family_Sorting",
+          "sessions_completed": 4,
+          "teacher_feedback": "modified"
+        }
+      ]
+    },
+    {
+      "student_code": "STU-041",
+      "age": 12,
+      "grade": 7,
+      "language_background": "Malayalam-English",
+      "archetype_hint": "Phonological Deficit",
+      "assessments": [
+        {
+          "period": 1,
+          "date": "2026-11-10",
+          "scores": {
+            "phonological_awareness": 35.9,
+            "rapid_naming_speed": 67.0,
+            "decoding_accuracy": 47.9,
+            "reading_fluency": 57.6,
+            "spelling_performance": 41.1
+          }
+        },
+        {
+          "period": 2,
+          "date": "2026-12-08",
+          "scores": {
+            "phonological_awareness": 47.7,
+            "rapid_naming_speed": 70.7,
+            "decoding_accuracy": 59.2,
+            "reading_fluency": 62.8,
+            "spelling_performance": 47.2
+          }
+        }
+      ],
+      "observation": {
+        "attention_level": 5,
+        "classroom_participation": 4,
+        "task_completion": 4,
+        "engagement": 2,
+        "flags": [
+          "sound_blending_difficulty",
+          "needs_audio_support"
+        ],
+        "note": "Observed pattern consistent with phonological deficit."
+      },
+      "activity_logs": [
+        {
+          "activity": "Phonics_Sound_Games",
+          "sessions_completed": 9,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "Multisensory_Letter_Tracing",
+          "sessions_completed": 4,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "TTS_Guided_Reading",
+          "sessions_completed": 3,
+          "teacher_feedback": "modified"
+        }
+      ]
+    },
+    {
+      "student_code": "STU-042",
+      "age": 13,
+      "grade": 8,
+      "language_background": "Hindi-English",
+      "archetype_hint": "Fluency & Decoding Gap",
+      "assessments": [
+        {
+          "period": 1,
+          "date": "2026-11-10",
+          "scores": {
+            "phonological_awareness": 73.8,
+            "rapid_naming_speed": 59.0,
+            "decoding_accuracy": 76.1,
+            "reading_fluency": 25.3,
+            "spelling_performance": 53.9
+          }
+        },
+        {
+          "period": 2,
+          "date": "2026-12-08",
+          "scores": {
+            "phonological_awareness": 76.6,
+            "rapid_naming_speed": 63.7,
+            "decoding_accuracy": 78.4,
+            "reading_fluency": 32.3,
+            "spelling_performance": 58.1
+          }
+        }
+      ],
+      "observation": {
+        "attention_level": 4,
+        "classroom_participation": 2,
+        "task_completion": 3,
+        "engagement": 5,
+        "flags": [
+          "skips_lines",
+          "slow_reading_pace"
+        ],
+        "note": "Observed pattern consistent with fluency & decoding gap."
+      },
+      "activity_logs": [
+        {
+          "activity": "Guided_Paired_Reading",
+          "sessions_completed": 7,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "Fluency_Repeated_Reading",
+          "sessions_completed": 9,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "TTS_Pace_Modeling",
+          "sessions_completed": 7,
+          "teacher_feedback": "accepted"
+        }
+      ]
+    },
+    {
+      "student_code": "STU-043",
+      "age": 11,
+      "grade": 6,
+      "language_background": "Hindi-English",
+      "archetype_hint": "Rapid Naming & Processing",
+      "assessments": [
+        {
+          "period": 1,
+          "date": "2026-11-10",
+          "scores": {
+            "phonological_awareness": 61.2,
+            "rapid_naming_speed": 41.8,
+            "decoding_accuracy": 50.8,
+            "reading_fluency": 54.7,
+            "spelling_performance": 50.0
+          }
+        },
+        {
+          "period": 2,
+          "date": "2026-12-08",
+          "scores": {
+            "phonological_awareness": 66.6,
+            "rapid_naming_speed": 46.9,
+            "decoding_accuracy": 54.1,
+            "reading_fluency": 59.1,
+            "spelling_performance": 54.7
+          }
+        }
+      ],
+      "observation": {
+        "attention_level": 5,
+        "classroom_participation": 3,
+        "task_completion": 5,
+        "engagement": 2,
+        "flags": [
+          "word_retrieval_hesitation",
+          "visual_fatigue"
+        ],
+        "note": "Observed pattern consistent with rapid naming & processing."
+      },
+      "activity_logs": [
+        {
+          "activity": "Timed_Rapid_Naming_Drills",
+          "sessions_completed": 9,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "Flashcard_Word_Recognition",
+          "sessions_completed": 8,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "Chunked_Text_Reading",
+          "sessions_completed": 5,
+          "teacher_feedback": "rejected"
+        }
+      ]
+    },
+    {
+      "student_code": "STU-044",
+      "age": 7,
+      "grade": 2,
+      "language_background": "Malayalam-English",
+      "archetype_hint": "Spelling & Orthographic Focus",
+      "assessments": [
+        {
+          "period": 1,
+          "date": "2026-11-10",
+          "scores": {
+            "phonological_awareness": 69.5,
+            "rapid_naming_speed": 58.3,
+            "decoding_accuracy": 62.9,
+            "reading_fluency": 70.0,
+            "spelling_performance": 38.2
+          }
+        },
+        {
+          "period": 2,
+          "date": "2026-12-08",
+          "scores": {
+            "phonological_awareness": 70.8,
+            "rapid_naming_speed": 60.7,
+            "decoding_accuracy": 68.7,
+            "reading_fluency": 75.7,
+            "spelling_performance": 48.8
+          }
+        }
+      ],
+      "observation": {
+        "attention_level": 2,
+        "classroom_participation": 3,
+        "task_completion": 2,
+        "engagement": 2,
+        "flags": [
+          "letter_reversal",
+          "inconsistent_spelling"
+        ],
+        "note": "Observed pattern consistent with spelling & orthographic focus."
+      },
+      "activity_logs": [
+        {
+          "activity": "Structured_Spelling_Practice",
+          "sessions_completed": 9,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "TTS_Spellcheck_Assist",
+          "sessions_completed": 6,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "Word_Family_Sorting",
+          "sessions_completed": 4,
+          "teacher_feedback": "modified"
+        }
+      ]
+    },
+    {
+      "student_code": "STU-045",
+      "age": 7,
+      "grade": 2,
+      "language_background": "Malayalam-English",
+      "archetype_hint": "Phonological Deficit",
+      "assessments": [
+        {
+          "period": 1,
+          "date": "2026-11-10",
+          "scores": {
+            "phonological_awareness": 38.0,
+            "rapid_naming_speed": 69.2,
+            "decoding_accuracy": 35.8,
+            "reading_fluency": 48.8,
+            "spelling_performance": 48.7
+          }
+        },
+        {
+          "period": 2,
+          "date": "2026-12-08",
+          "scores": {
+            "phonological_awareness": 46.3,
+            "rapid_naming_speed": 74.2,
+            "decoding_accuracy": 40.7,
+            "reading_fluency": 59.7,
+            "spelling_performance": 53.8
+          }
+        }
+      ],
+      "observation": {
+        "attention_level": 4,
+        "classroom_participation": 3,
+        "task_completion": 4,
+        "engagement": 2,
+        "flags": [
+          "sound_blending_difficulty",
+          "needs_audio_support"
+        ],
+        "note": "Observed pattern consistent with phonological deficit."
+      },
+      "activity_logs": [
+        {
+          "activity": "Phonics_Sound_Games",
+          "sessions_completed": 7,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "Multisensory_Letter_Tracing",
+          "sessions_completed": 6,
+          "teacher_feedback": "accepted"
+        },
+        {
+          "activity": "TTS_Guided_Reading",
+          "sessions_completed": 2,
+          "teacher_feedback": "modified"
+        }
+      ]
+    }
+  ]
+}
